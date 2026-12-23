@@ -1,6 +1,6 @@
 # Hi, I'm Jeremy Frasure 👋
 
-Indie game developer, English teacher, and builder based in Hiroshima, Japan.
+Indie game developer, Truck driver, English Teacher, and builder based in Hiroshima, Japan.
 
 I work three jobs (5:00 AM to 9:00 PM most days) and raise two kids—so time is my scarcest resource. I build with **Grok Build** and a coordinated team of **Grok Bots** that help me keep shipping real projects across mobile, PC, and publishing without dropping the ball between shifts.
 
